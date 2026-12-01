@@ -101,3 +101,5 @@ W<img width="977" height="700" alt="WhatsApp Image 2026-12-01 at 2 21 14 PM" src
 
 
 ### Result:
+
+Implementation of Link Analysis using HITS Algorithm successfully implemented
