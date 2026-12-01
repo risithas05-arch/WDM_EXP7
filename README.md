@@ -1,5 +1,7 @@
 ### EX7 Implementation of Link Analysis using HITS Algorithm
-### DATE: 
+### DATE:30/11/2026
+### NAME: RISITHA S
+### REG NO: 212225240119
 ### AIM: To implement Link Analysis using HITS Algorithm in Python.
 ### Description:
 <div align = "justify">
@@ -93,5 +95,9 @@ plt.show()
 ```
 
 ### Output:
+W<img width="977" height="700" alt="WhatsApp Image 2026-12-01 at 2 21 14 PM" src="https://github.com/user-attachments/assets/ea95cae1-55c3-4b0f-bf98-475b5aa6f65f" />
+
+<img width="673" height="106" alt="WhatsApp Image 2026-12-01 at 2 21 03 PM" src="https://github.com/user-attachments/assets/2e5d2055-d976-438e-ba03-eb1cfd2123b8" />
+
 
 ### Result:
